@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كشافة البنيان المرصوص - ذي قار</title>
+    
+    <!-- الخطوط -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- الأنيميشن -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/neon.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+
+    <!-- شاشة التحميل النيونية -->
+    <div id="neon-loader" class="neon-loader">
+        <div class="neon-text" data-text="كشافة البنيان المرصوص">كشافة البنيان المرصوص</div>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+        <div class="loading-text">جاري تحميل نظام الكشافة...</div>
+    </div>
+
+    <!-- الهيدر الرئيسي -->
+    <header class="main-header" id="main-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo-container">
+                    <div class="logo-neon">
+                        <i class="fas fa-campground neon-logo"></i>
+                        <span class="logo-text">
+                            <span class="logo-main">كشافة البنيان المرصوص</span>
+                            <span class="logo-sub">محافظة ذي قار</span>
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="user-info">
+                        <i class="fas fa-user-circle"></i>
+                        <span id="username">مرحباً بالزائر</span>
+                    </div>
+                    <button class="btn-login" onclick="openLogin()">تسجيل الدخول</button>
+                </div>
+            </div>
+
+            <!-- القائمة الرئيسية -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="#departments" class="nav-link"><i class="fas fa-sitemap"></i> الأقسام</a></li>
+                    <li><a href="#districts" class="nav-link"><i class="fas fa-map-marked-alt"></i> أقضية ذي قار</a></li>
+                    <li><a href="#activities" class="nav-link"><i class="fas fa-hiking"></i> الأنشطة</a></li>
+                    <li><a href="#cultural" class="nav-link"><i class="fas fa-book-open"></i> القسم الثقافي</a></li>
+                    <li><a href="#gallery" class="nav-link"><i class="fas fa-images"></i> معرض الصور</a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fas fa-phone-alt"></i> اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+        
+        <!-- قسم البطل -->
+        <section id="home" class="hero-section">
+            <div class="hero-overlay">
+                <div class="container">
+                    <div class="hero-content animate__animated animate__fadeInUp">
+                        <h1 class="hero-title">
+                            <span class="neon-title">كشافة البنيان المرصوص</span>
+                        </h1>
+                        <p class="hero-subtitle">نحو جيل كشفي واعي، فاعل، ومؤثر في محافظة ذي قار</p>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number" id="members-count">1500+</div>
+                                <div class="stat-label">عضو كشفي</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" id="activities-count">320+</div>
+                                <div class="stat-label">نشاط كشفي</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" id="districts-count">8</div>
+                                <div class="stat-label">قضاء في ذي قار</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" id="projects-count">45+</div>
+                                <div class="stat-label">مشروع مجتمعي</div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-buttons">
+                            <button class="btn-primary" onclick="openRegister()">
+                                <i class="fas fa-user-plus"></i> انضم إلينا
+                            </button>
+                            <button class="btn-secondary" onclick="scrollToSection('activities')">
+                                <i class="fas fa-calendar-alt"></i> جدول الأنشطة
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الأقسام الإدارية -->
+        <section id="departments" class="departments-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-network-wired"></i> الأقسام الإدارية
+                    </h2>
+                    <p class="section-subtitle">هيكلية العمل الكشفي في محافظة ذي قار</p>
+                </div>
+
+                <div class="departments-grid">
+                    <!-- قسم القيادة العامة -->
+                    <div class="department-card" data-dept="leadership">
+                        <div class="card-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3 class="card-title">القيادة العامة</h3>
+                        <p class="card-description">الإشراف العام والتخطيط الاستراتيجي</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-users"></i> 12 عضو</span>
+                            <span><i class="fas fa-tasks"></i> 45 نشاط</span>
+                        </div>
+                        <button class="card-btn" onclick="openDepartment('leadership')">
+                            التفاصيل <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+
+                    <!-- قسم الشؤون الإدارية -->
+                    <div class="department-card" data-dept="administration">
+                        <div class="card-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h3 class="card-title">الشؤون الإدارية</h3>
+                        <p class="card-description">إدارة الملفات والسجلات والعضوية</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-users"></i> 8 أعضاء</span>
+                            <span><i class="fas fa-file-alt"></i> 1200 ملف</span>
+                        </div>
+                        <button class="card-btn" onclick="openDepartment('administration')">
+                            التفاصيل <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+
+                    <!-- قسم التدريب -->
+                    <div class="department-card" data-dept="training">
+                        <div class="card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="card-title">قسم التدريب والتأهيل</h3>
+                        <p class="card-description">برامج التدريب والتطوير الكشفي</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-users"></i> 15 مدرب</span>
+                            <span><i class="fas fa-certificate"></i> 85 دورة</span>
+                        </div>
+                        <button class="card-btn" onclick="openDepartment('training')">
+                            التفاصيل <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+
+                    <!-- قسم الأنشطة -->
+                    <div class="department-card" data-dept="activities">
+                        <div class="card-icon">
+                            <i class="fas fa-hiking"></i>
+                        </div>
+                        <h3 class="card-title">قسم الأنشطة والفعاليات</h3>
+                        <p class="card-description">تنظيم الرحلات والمخيمات والفعاليات</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-users"></i> 10 منظمين</span>
+                            <span><i class="fas fa-calendar"></i> 320 فعالية</span>
+                        </div>
+                        <button class="card-btn" onclick="openDepartment('activities')">
+                            التفاصيل <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+
+                    <!-- قسم الثقافي -->
+                    <div class="department-card" data-dept="cultural">
+                        <div class="card-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3 class="card-title">القسم الثقافي والدعوي</h3>
+                        <p class="card-description">البرامج الثقافية والندوات والمحاضرات</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-users"></i> 7 أعضاء</span>
+                            <span><i class="fas fa-book"></i> 150 محتوى</span>
+                        </div>
+                        <button class="card-btn" onclick="openDepartment('cultural')">
+                            التفاصيل <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+
+                    <!-- قسم العلاقات -->
+                    <div class="department-card" data-dept="relations">
+                        <div class="card-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 class="card-title">قسم العلاقات العامة</h3>
+                        <p class="card-description">التواصل مع المؤسسات والجهات الداعمة</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-users"></i> 6 أعضاء</span>
+                            <span><i class="fas fa-network-wired"></i> 50 شراكة</span>
+                        </div>
+                        <button class="card-btn" onclick="openDepartment('relations')">
+                            التفاصيل <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+
+                    <!-- قسم التقنية -->
+                    <div class="department-card" data-dept="tech">
+                        <div class="card-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3 class="card-title">قسم التقنية والمعلومات</h3>
+                        <p class="card-description">إدارة الأنظمة التقنية وقواعد البيانات</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-users"></i> 5 أعضاء</span>
+                            <span><i class="fas fa-server"></i> 10 نظام</span>
+                        </div>
+                        <button class="card-btn" onclick="openDepartment('tech')">
+                            التفاصيل <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+
+                    <!-- قسم المشاريع -->
+                    <div class="department-card" data-dept="projects">
+                        <div class="card-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h3 class="card-title">قسم المشاريع</h3>
+                        <p class="card-description">تصميم وتنفيذ المشاريع المجتمعية</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-users"></i> 8 أعضاء</span>
+                            <span><i class="fas fa-tasks"></i> 45 مشروع</span>
+                        </div>
+                        <button class="card-btn" onclick="openDepartment('projects')">
+                            التفاصيل <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم أقضية ذي قار -->
+        <section id="districts" class="districts-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-map-marked-alt"></i> أقضية محافظة ذي قار
+                    </h2>
+                    <p class="section-subtitle">نظام التبليغ والإشعارات لكل قضاء</p>
+                </div>
+
+                <div class="districts-control">
+                    <div class="district-selector">
+                        <select id="districtSelect" class="district-dropdown">
+                            <option value="">اختر القضاء...</option>
+                            <option value="nasiriyah">مركز القضاء - الناصرية</option>
+                            <option value="suq">سوق الشيوخ</option>
+                            <option value="shatra">الشطرة</option>
+                            <option value="rifai">الرفاعي</option>
+                            <option value="al-batha">البطحة</option>
+                            <option value="al-fuhud">الفهود</option>
+                            <option value="al-chibayish">الجبايش</option>
+                            <option value="al-gharraf">الغرة</option>
+                        </select>
+                        <button class="btn-notify" onclick="sendDistrictNotification()">
+                            <i class="fas fa-bullhorn"></i> إرسال إشعار
+                        </button>
+                    </div>
+
+                    <div class="notification-panel">
+                        <h3><i class="fas fa-bell"></i> لوحة التبليغات</h3>
+                        <div class="notification-form">
+                            <textarea id="notificationText" placeholder="اكتب البلاغ أو الإشعار هنا..." rows="4"></textarea>
+                            <div class="form-actions">
+                                <button class="btn-send" onclick="sendNotification()">
+                                    <i class="fas fa-paper-plane"></i> إرسال للقضاء المحدد
+                                </button>
+                                <button class="btn-send-all" onclick="sendToAllDistricts()">
+                                    <i class="fas fa-broadcast-tower"></i> إرسال لجميع الأقضية
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="districts-grid">
+                    <!-- سيتم تعبئتها بالجافاسكريبت -->
+                </div>
+            </div>
+        </section>
+
+        <!-- القسم الثقافي -->
+        <section id="cultural" class="cultural-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-book-open"></i> القسم الثقافي
+                    </h2>
+                    <p class="section-subtitle">مكتبة الكشافة والمواد التدريبية</p>
+                </div>
+
+                <div class="cultural-content">
+                    <div class="library-section">
+                        <h3><i class="fas fa-book"></i> المكتبة الكشفية</h3>
+                        <div class="library-items">
+                            <div class="library-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <h4>دليل القائد الكشفي</h4>
+                                <p>دليل شامل للقائد الكشفي</p>
+                                <button class="btn-download">تحميل</button>
+                            </div>
+                            <div class="library-item">
+                                <i class="fas fa-video"></i>
+                                <h4>فيديوهات تدريبية</h4>
+                                <p>مجموعة فيديوهات للتدريب</p>
+                                <button class="btn-download">مشاهدة</button>
+                            </div>
+                            <div class="library-item">
+                                <i class="fas fa-newspaper"></i>
+                                <h4>مجلة الكشافة</h4>
+                                <p>أعداد مجلة الكشافة</p>
+                                <button class="btn-download">قراءة</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- لوحة التحكم (للمسؤولين) -->
+        <div id="adminPanel" class="admin-panel">
+            <button class="admin-toggle" onclick="toggleAdminPanel()">
+                <i class="fas fa-cogs"></i>
+            </button>
+            
+            <div class="panel-content">
+                <h3><i class="fas fa-user-shield"></i> لوحة التحكم</h3>
+                
+                <div class="admin-section">
+                    <h4><i class="fas fa-users-cog"></i> إدارة الأعضاء</h4>
+                    <div class="admin-actions">
+                        <button onclick="manageUsers()"><i class="fas fa-user-plus"></i> إضافة عضو</button>
+                        <button onclick="viewUsers()"><i class="fas fa-list"></i> عرض الأعضاء</button>
+                        <button onclick="editPermissions()"><i class="fas fa-user-tag"></i> الصلاحيات</button>
+                    </div>
+                </div>
+
+                <div class="admin-section">
+                    <h4><i class="fas fa-tasks"></i> إدارة الأنشطة</h4>
+                    <div class="admin-actions">
+                        <button onclick="addActivity()"><i class="fas fa-plus"></i> نشاط جديد</button>
+                        <button onclick="manageActivities()"><i class="fas fa-edit"></i> تعديل الأنشطة</button>
+                    </div>
+                </div>
+
+                <div class="admin-section">
+                    <h4><i class="fas fa-chart-bar"></i> التقارير</h4>
+                    <div class="admin-actions">
+                        <button onclick="generateReport()"><i class="fas fa-file-excel"></i> تقرير Excel</button>
+                        <button onclick="viewStats()"><i class="fas fa-chart-pie"></i> الإحصائيات</button>
+                    </div>
+                </div>
+
+                <div class="admin-login">
+                    <input type="password" id="adminCode" placeholder="أدخل رمز التحكم">
+                    <button onclick="verifyAdmin()"><i class="fas fa-key"></i> دخول المسؤول</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>كشافة البنيان المرصوص</h3>
+                    <p>محافظة ذي قار - العراق</p>
+                    <p>نحو جيل كشفي واعي وفاعل</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="#departments"><i class="fas fa-arrow-left"></i> الأقسام</a></li>
+                        <li><a href="#districts"><i class="fas fa-arrow-left"></i> الأقضية</a></li>
+                        <li><a href="#activities"><i class="fas fa-arrow-left"></i> الأنشطة</a></li>
+                        <li><a href="#cultural"><i class="fas fa-arrow-left"></i> الثقافي</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>التواصل</h3>
+                    <p><i class="fas fa-phone"></i> 0770XXXXXXX</p>
+                    <p><i class="fas fa-envelope"></i> info@scout-dhiqar.iq</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 كشافة البنيان المرصوص - ذي قار. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- نافذة تسجيل الدخول -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeLogin()">&times;</span>
+            <h2><i class="fas fa-sign-in-alt"></i> تسجيل الدخول</h2>
+            <form id="loginForm">
+                <input type="text" placeholder="اسم المستخدم" required>
+                <input type="password" placeholder="كلمة المرور" required>
+                <select id="userType">
+                    <option value="member">عضو</option>
+                    <option value="district_admin">مسؤول قضاء</option>
+                    <option value="department_admin">مسؤول قسم</option>
+                    <option value="super_admin">المدير العام</option>
+                </select>
+                <button type="submit">دخول</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- نافذة التسجيل -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeRegister()">&times;</span>
+            <h2><i class="fas fa-user-plus"></i> انضم إلينا</h2>
+            <form id="registerForm">
+                <input type="text" placeholder="الاسم الثلاثي" required>
+                <input type="number" placeholder="العمر" required>
+                <select id="registerDistrict" required>
+                    <option value="">اختر قضائك</option>
+                    <option value="nasiriyah">الناصرية</option>
+                    <option value="suq">سوق الشيوخ</option>
+                    <option value="shatra">الشطرة</option>
+                    <option value="rifai">الرفاعي</option>
+                    <option value="al-batha">البطحة</option>
+                    <option value="al-fuhud">الفهود</option>
+                    <option value="al-chibayish">الجبايش</option>
+                    <option value="al-garraf">الغرة</option>
+                </select>
+                <input type="tel" placeholder="رقم الهاتف" required>
+                <input type="email" placeholder="البريد الإلكتروني">
+                <button type="submit">تسجيل</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/notifications.js"></script>
+    <script src="js/admin.js"></script>
+    
+    <!-- Firebase (للإشعارات في الوقت الحقيقي) -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <script>
+        // تهيئة Firebase
+        const firebaseConfig = {
+            apiKey: "AIzaSyDEXAMPLEabcdefghijklmnopqrstuvwxyz",
+            authDomain: "scout-dhiqar.firebaseapp.com",
+            databaseURL: "https://scout-dhiqar-default-rtdb.firebaseio.com",
+            projectId: "scout-dhiqar",
+            storageBucket: "scout-dhiqar.appspot.com",
+            messagingSenderId: "123456789012",
+            appId: "1:123456789012:web:abcdef1234567890abcdef"
+        };
+        
+        // تهيئة Firebase
+        firebase.initializeApp(firebaseConfig);
+        const database = firebase.database();
+    </script>
+</body>
+</html>

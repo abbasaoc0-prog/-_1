@@ -1,0 +1,421 @@
+/* أنيميشن النيون */
+@keyframes neonGlow {
+    0%, 100% {
+        text-shadow: 
+            0 0 10px #00ffea,
+            0 0 20px #00ffea,
+            0 0 30px #00ffea,
+            0 0 40px #00ffea,
+            0 0 70px #00ffea,
+            0 0 80px #00ffea,
+            0 0 100px #00ffea;
+    }
+    50% {
+        text-shadow: 
+            0 0 5px #00ffea,
+            0 0 10px #00ffea,
+            0 0 15px #00ffea,
+            0 0 20px #00ffea,
+            0 0 35px #00ffea,
+            0 0 40px #00ffea,
+            0 0 50px #00ffea;
+    }
+}
+
+@keyframes neonPulse {
+    0%, 100% {
+        box-shadow: 
+            0 0 10px rgba(0, 255, 234, 0.7),
+            0 0 20px rgba(0, 255, 234, 0.5),
+            0 0 30px rgba(0, 255, 234, 0.3);
+    }
+    50% {
+        box-shadow: 
+            0 0 20px rgba(0, 255, 234, 0.9),
+            0 0 40px rgba(0, 255, 234, 0.7),
+            0 0 60px rgba(0, 255, 234, 0.5);
+    }
+}
+
+@keyframes loadingAnimation {
+    0% { width: 0%; }
+    50% { width: 50%; }
+    100% { width: 100%; }
+}
+
+/* شاشة التحميل النيونية */
+.neon-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #0a1929 0%, #1a2b3c 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease;
+}
+
+.neon-text {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #00ffea;
+    animation: neonGlow 2s infinite;
+    margin-bottom: 3rem;
+    text-align: center;
+    font-family: 'Tajawal', sans-serif;
+    position: relative;
+}
+
+.neon-text::before {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    color: #00ffea;
+    filter: blur(15px);
+    z-index: -1;
+}
+
+.loading-bar {
+    width: 400px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    border: 2px solid rgba(0, 255, 234, 0.3);
+}
+
+.loading-progress {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #00ffea, #0099ff);
+    animation: loadingAnimation 3s ease-in-out infinite;
+    position: relative;
+}
+
+.loading-progress::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(255, 255, 255, 0.4), 
+        transparent);
+    animation: shine 1.5s infinite;
+}
+
+.loading-text {
+    margin-top: 20px;
+    color: #00ffea;
+    font-size: 1.2rem;
+    animation: neonPulse 2s infinite;
+}
+
+@keyframes shine {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+/* شعار النيون في الهيدر */
+.neon-logo {
+    font-size: 2.5rem;
+    color: #00ffea;
+    animation: neonGlow 3s infinite;
+    margin-right: 15px;
+}
+
+.logo-neon {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 15px;
+    background: rgba(0, 255, 234, 0.1);
+    border: 1px solid rgba(0, 255, 234, 0.3);
+    animation: neonPulse 4s infinite;
+}
+
+/* عناوين النيون */
+.neon-title {
+    color: #00ffea;
+    animation: neonGlow 3s infinite;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background: rgba(0, 255, 234, 0.1);
+    display: inline-block;
+}
+
+/* أزرار النيون */
+.btn-neon {
+    background: rgba(0, 255, 234, 0.1);
+    border: 2px solid #00ffea;
+    color: #00ffea;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    animation: neonPulse 3s infinite;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-neon:hover {
+    background: rgba(0, 255, 234, 0.3);
+    animation: none;
+    box-shadow: 
+        0 0 20px rgba(0, 255, 234, 0.7),
+        0 0 40px rgba(0, 255, 234, 0.5);
+    transform: translateY(-3px);
+}
+
+.btn-neon::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(255, 255, 255, 0.2), 
+        transparent);
+    transition: 0.5s;
+}
+
+.btn-neon:hover::before {
+    left: 100%;
+}
+
+/* بطاقات النيون */
+.neon-card {
+    background: rgba(0, 255, 234, 0.05);
+    border: 1px solid rgba(0, 255, 234, 0.2);
+    border-radius: 15px;
+    padding: 25px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.neon-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, 
+        #00ffea, #0099ff, #00ffea);
+    z-index: -1;
+    border-radius: 17px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.neon-card:hover::before {
+    opacity: 1;
+}
+
+.neon-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 
+        0 10px 30px rgba(0, 255, 234, 0.3),
+        0 0 50px rgba(0, 255, 234, 0.1);
+}
+
+/* تأثير النيون للنص */
+.text-neon {
+    color: #00ffea;
+    text-shadow: 
+        0 0 10px rgba(0, 255, 234, 0.7),
+        0 0 20px rgba(0, 255, 234, 0.5);
+}
+
+/* حدود النيون */
+.border-neon {
+    border: 2px solid #00ffea;
+    box-shadow: 
+        0 0 10px rgba(0, 255, 234, 0.5),
+        inset 0 0 10px rgba(0, 255, 234, 0.2);
+}
+
+/* خلفية النيون */
+.bg-neon {
+    background: linear-gradient(135deg, 
+        rgba(0, 255, 234, 0.1) 0%,
+        rgba(0, 153, 255, 0.1) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.bg-neon::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, 
+        transparent, #00ffea, transparent);
+    animation: neonLine 3s infinite;
+}
+
+@keyframes neonLine {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}
+
+/* تأثير النيون للصور */
+.img-neon {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.img-neon::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, 
+        rgba(0, 255, 234, 0.3), 
+        rgba(0, 153, 255, 0.3));
+    mix-blend-mode: overlay;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.img-neon:hover::after {
+    opacity: 1;
+}
+
+/* تنبيهات النيون */
+.neon-alert {
+    background: rgba(0, 255, 234, 0.1);
+    border: 2px solid #00ffea;
+    color: #00ffea;
+    padding: 15px;
+    border-radius: 10px;
+    animation: neonPulse 2s infinite;
+    position: relative;
+    overflow: hidden;
+}
+
+.neon-alert::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: #00ffea;
+    animation: neonScan 2s infinite;
+}
+
+@keyframes neonScan {
+    0% { top: 0; }
+    50% { top: 100%; }
+    100% { top: 0; }
+}
+
+/* شريط التقدم النيوني */
+.neon-progress {
+    height: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid rgba(0, 255, 234, 0.3);
+}
+
+.neon-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, 
+        #00ffea, #0099ff);
+    position: relative;
+    width: 0;
+    transition: width 1s ease;
+}
+
+.neon-progress-bar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(255, 255, 255, 0.4), 
+        transparent);
+    animation: shine 1.5s infinite;
+}
+
+/* تأثير الكتابة النيونية */
+.typewriter {
+    overflow: hidden;
+    border-right: 3px solid #00ffea;
+    white-space: nowrap;
+    animation: 
+        typing 3.5s steps(40, end),
+        blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: #00ffea; }
+}
+
+/* إضاءة النيون عند المرور */
+.hover-neon:hover {
+    animation: neonGlow 1s infinite;
+    color: #00ffea !important;
+}
+
+/* النجوم النيونية */
+.star-neon {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: #00ffea;
+    border-radius: 50%;
+    animation: twinkle 2s infinite;
+    box-shadow: 0 0 10px #00ffea;
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 0.2; }
+    50% { opacity: 1; }
+}
+
+/* شبكة النيون */
+.neon-grid {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(rgba(0, 255, 234, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 234, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+    z-index: -1;
+    opacity: 0.3;
+}
